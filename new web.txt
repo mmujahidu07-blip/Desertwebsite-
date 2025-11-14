@@ -1,0 +1,456 @@
+<html lang="en" class="scroll-smooth">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+      <meta name="description" content="Book your perfect desert safari in Dubai with the most trusted website. Evening, morning, overnight safaris and dinner packages. Best prices guaranteed for Dubai desert adventures.">
+      <meta name="theme-color" content="#ffffff">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="robots" content="">
+
+      <!-- Alpine.js - Load first -->
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.3/cdn.min.js"></script>
+      
+      <!-- Font Links -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+      <title>Desert Safari Dubai - Most Trusted Safari Booking Website | Dubai Desert Tours</title>
+      <!-- SEO Description -->
+      <meta name="description" content="Book your perfect desert safari in Dubai with the most trusted website. Evening, morning, overnight safaris and dinner packages. Best prices guaranteed for Dubai desert adventures.">
+
+      <!-- Performance optimization: Preload critical resources -->
+      <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+      
+      <!-- Core CSS and Scripts -->
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script defer src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.45.1/apexcharts.min.js"></script>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+      
+      <!-- Project-specific styles -->
+      <style>
+        /* Base styles */
+        :root {
+          --primary-color: #FF8C00;
+          --secondary-color: #D2691E;
+          --accent-color: ;
+        }
+
+        /* Strict no-scrollbar rules */
+        * {
+          -ms-overflow-style: none !important;  /* IE and Edge */
+          scrollbar-width: none !important;     /* Firefox */
+        }
+        *::-webkit-scrollbar {
+          display: none !important;             /* Chrome, Safari and Opera */
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+          font-family: Inter, Inter, system-ui, sans-serif;
+        }
+        body {
+          font-family: Inter, Inter, system-ui, sans-serif;
+        }
+
+        /* Interactive elements */
+        .interactive-element {
+          transition: all 0.3s ease;
+        }
+        .interactive-element:hover {
+          transform: translateY(-2px);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+          width: 8px;
+          height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+          background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+          background: #888;
+          border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+          background: #555;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        .fade-in {
+          animation: fadeIn 0.5s ease-in-out;
+        }
+      </style>
+
+      <!-- Dynamic Meta Tags -->
+      <meta name="description" content="">
+      <meta name="keywords" content="">
+      <meta name="robots" content="">
+      <meta property="og:title" content="">
+      <meta property="og:description" content="">
+      <meta property="og:image" content="">
+      <meta property="og:type" content="website">
+      <meta property="og:locale" content="en_US">
+      <meta property="og:site_name" content="Desert Safari Dubai">
+      
+      <!-- Favicon -->
+      <link rel="icon" type="image/x-icon" href="https://placehold.co/32x32/FF8C00/FFFFFF?text&#x3D;DSD">
+
+      <!-- Header Scripts -->
+      <script id="header-scripts">
+        // This script tag will be replaced with actual scripts.head content
+        if (window.scripts && window.scripts.head) {
+          document.getElementById('header-scripts').outerHTML = window.scripts.head;
+        }
+      </script>
+
+      <!-- Project Configuration -->
+      <script>
+        window.projectConfig = {
+          name: 'Desert Safari Dubai',
+          type: '',
+          settings: {
+            colors: {
+              primary: '#FF8C00',
+              secondary: '#D2691E',
+              accent: ''
+            },
+            fonts: {
+              primary: 'Inter',
+              secondary: 'Inter'
+            }
+          }
+        };
+      </script>
+   <style>
+        [data-section-id] {
+          display: none;
+        }
+        [data-section-id]:first-child {
+          display: block;
+        }
+      </style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+   <body class="antialiased text-gray-900 bg-white">
+      <!-- Skip to main content link for accessibility -->
+      <a href="#main-content" 
+         class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black">
+         Skip to main content
+      </a>
+
+      <!-- Content will be injected here by the build process -->
+      <mountpoint><div id="RolloutPageContent"><span class="mr-1" id="el-gfnyni5q">+923402350367</span>
+<section id="hero" class="relative h-screen overflow-hidden">
+  <div class="absolute inset-0">
+    <div class="hero-slider h-full">
+      <div class="hero-slide absolute inset-0 opacity-100 transition-opacity duration-1000">
+        <img src="https://images.unsplash.com/photo-1624062999726-083e5268525d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8RHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDE4NHww&ixlib=rb-4.1.0&q=80&w=1080" alt="White SUV on brown sand dunes" class="w-full h-full object-cover">
+      </div>
+      <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+        <img src="https://images.unsplash.com/photo-1549944850-84e00be4203b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8RHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDE4NHww&ixlib=rb-4.1.0&q=80&w=1080" alt="2 hours drive from Dubai into the desert" class="w-full h-full object-cover">
+      </div>
+      <div class="hero-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+        <img src="https://images.unsplash.com/photo-1494674557684-c26be0f88950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8RHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDE4NHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Safari ride in Dubai desert" class="w-full h-full object-cover">
+      </div>
+    </div>
+    <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+  </div>
+  
+  <div class="relative z-10 flex items-center justify-center h-full">
+    <div class="text-center text-white max-w-4xl px-4">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+        Desert Safari Dubai – Most trusted website to book your safari in Dubai
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 text-gray-200">
+        Experience the thrill of the desert with our premium safari packages
+      </p>
+      <a href="#featured-packages" class="inline-block bg-amber-600 hover:bg-amber-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors duration-300">
+        Explore Packages
+      </a>
+    </div>
+  </div>
+  
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
+    <div class="flex space-x-2">
+      <button class="hero-dot w-3 h-3 rounded-full bg-white opacity-70" data-slide="0"></button>
+      <button class="hero-dot w-3 h-3 rounded-full bg-white opacity-70" data-slide="1"></button>
+      <button class="hero-dot w-3 h-3 rounded-full bg-white opacity-70" data-slide="2"></button>
+    </div>
+  </div>
+</section>
+<section id="about" class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About</h2>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto">Discover why we're Dubai's most trusted desert safari provider</p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <h3 class="text-2xl font-semibold text-gray-900">Your Gateway to Arabian Adventures</h3>
+        <p class="text-gray-700 leading-relaxed">
+          We offer all-inclusive packages for different kinds of desert safaris and Dubai tours. From thrilling dune bashing to serene sunset views, experience the magic of the Arabian desert with expert guides and premium service.
+        </p>
+        <p class="text-gray-700 leading-relaxed">
+          With over 10 years of experience, we ensure every moment in the desert becomes a cherished memory. Our fleet of luxury 4x4 vehicles and professional guides guarantee safety, comfort, and unforgettable adventures.
+        </p>
+        <ul class="space-y-3">
+          <li class="flex items-start">
+            <span class="text-amber-600 mr-2">✓</span>
+            <span class="text-gray-700">Expert local guides with 10+ years experience</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-amber-600 mr-2">✓</span>
+            <span class="text-gray-700">Luxury 4x4 vehicles with safety features</span>
+          </li>
+          <li class="flex items-start">
+            <span class="text-amber-600 mr-2">✓</span>
+            <span class="text-gray-700">All-inclusive packages with no hidden costs</span>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="grid grid-cols-2 gap-4">
+        <div class="space-y-4">
+          <img src="https://images.unsplash.com/photo-1624062999726-083e5268525d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDIyMnww&ixlib=rb-4.1.0&q=80&w=1080" alt="White SUV on brown sand" class="w-full h-48 object-cover rounded-lg">
+          <img src="https://images.unsplash.com/photo-1549944850-84e00be4203b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8ZHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDIyMnww&ixlib=rb-4.1.0&q=80&w=1080" alt="2 hours drive from Dubai into the desert" class="w-full h-48 object-cover rounded-lg">
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1494674557684-c26be0f88950?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8ZHViYWklMjBkZXNlcnQlMjBzYWZhcml8ZW58MXwwfHx8MTc2MjcxMDIyMnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Safari ride" class="w-full h-96 object-cover rounded-lg">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="featured-packages" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Safari Packages</h2>
+      <p class="text-lg text-gray-600">Choose your perfect desert adventure</p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1629112266900-a82618171727?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZGVzZXJ0JTIwc2FmYXJpJTIwc3V2fGVufDF8MHx8fDE3NjI3MTAzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Evening Desert Safari" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Evening Desert Safari</h3>
+          <p class="text-gray-600 text-sm mb-3">Experience magical sunset over golden dunes with thrilling dune bashing, camel rides, and BBQ dinner.</p>
+          <p class="text-sm text-amber-600 font-medium mb-4">3:00 PM - 9:30 PM</p>
+          <button class="w-full bg-amber-600 hover:bg-amber-700 text-white py-2 px-4 rounded transition-colors duration-300">More</button>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1629112258884-2a8bf67986f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8ZGVzZXJ0JTIwc2FmYXJpJTIwc3V2fGVufDF8MHx8fDE3NjI3MTAzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Morning Desert Safari" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Morning Desert Safari</h3>
+          <p class="text-gray-600 text-sm mb-3">Start your day with adrenaline-pumping dune bashing, sandboarding, and breathtaking sunrise views.</p>
+          <p class="text-sm text-amber-600 font-medium mb-4">8:00 AM - 12:00 PM</p>
+          <button class="w-full bg-amber-600 hover:bg-amber-700 text-white py-2 px-4 rounded transition-colors duration-300">More</button>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1629112250823-3f091e001783?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8ZGVzZXJ0JTIwc2FmYXJpJTIwc3V2fGVufDF8MHx8fDE3NjI3MTAzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Overnight Desert Safari" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Overnight Desert Safari</h3>
+          <p class="text-gray-600 text-sm mb-3">Sleep under starlit skies with complete camping setup, BBQ dinner, and authentic Bedouin experience.</p>
+          <p class="text-sm text-amber-600 font-medium mb-4">3:00 PM - 9:00 AM</p>
+          <button class="w-full bg-amber-600 hover:bg-amber-700 text-white py-2 px-4 rounded transition-colors duration-300">More</button>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1629112266900-a82618171727?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZGVzZXJ0JTIwc2FmYXJpJTIwc3V2fGVufDF8MHx8fDE3NjI3MTAzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Dinner Only" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Dinner Only</h3>
+          <p class="text-gray-600 text-sm mb-3">Skip the dune bashing and enjoy our exclusive desert camp with cultural performances and BBQ feast.</p>
+          <p class="text-sm text-amber-600 font-medium mb-4">6:00 PM - 9:30 PM</p>
+          <button class="w-full bg-amber-600 hover:bg-amber-700 text-white py-2 px-4 rounded transition-colors duration-300">More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="other-tours" class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Tours</h2>
+      <p class="text-lg text-gray-600">Explore Dubai beyond the desert</p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1687754715959-41fed2161528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZHViYWklMjBza3lsaW5lJTIwYWVyaWFsfGVufDF8MHx8fDE3NjI3MTAzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="City Tours & Excursions" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">City Tours & Excursions</h3>
+          <p class="text-gray-600 text-sm">Discover iconic landmarks including Burj Khalifa, Dubai Mall, and historic districts</p>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1734456083801-5e1a7d20dde2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8ZHViYWklMjBza3lsaW5lJTIwYWVyaWFsfGVufDF8MHx8fDE3NjI3MTAzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Dhow Cruise Dinner" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Dhow Cruise Dinner</h3>
+          <p class="text-gray-600 text-sm">Traditional wooden boat dinner cruise with stunning Dubai skyline views</p>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1710026466419-25cbd169303a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8ZHViYWklMjBza3lsaW5lJTIwYWVyaWFsfGVufDF8MHx8fDE3NjI3MTAzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Corporate Events" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Corporate Events</h3>
+          <p class="text-gray-600 text-sm">Customized team building and corporate hospitality in stunning desert settings</p>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <img src="https://images.unsplash.com/photo-1687754715959-41fed2161528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZHViYWklMjBza3lsaW5lJTIwYWVyaWFsfGVufDF8MHx8fDE3NjI3MTAzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Popular Dubai Activities" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Popular Dubai Activities</h3>
+          <p class="text-gray-600 text-sm">From skydiving to water sports, explore Dubai's thrilling adventure offerings</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="gallery" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Gallery</h2>
+      <p class="text-lg text-gray-600">Experience the magic through our lens</p>
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="group relative overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1638024510305-c36fcc0bf3b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Desert safari dunes" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+      
+      <div class="group relative overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1695020967240-05cc05c091fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Group walking in desert" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+      
+      <div class="group relative overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1553324533-33616fe1c4de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Aerial desert view" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+      
+      <div class="group relative overflow-hidden rounded-lg sm:col-span-2 lg:col-span-1">
+        <img src="https://images.unsplash.com/photo-1638024510305-c36fcc0bf3b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Desert safari experience" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+      
+      <div class="group relative overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1695020967240-05cc05c091fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Desert adventure" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+      
+      <div class="group relative overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1553324533-33616fe1c4de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2MzQ2fDB8MXxzZWFyY2h8M3x8ZGVzZXJ0JTIwc2FmYXJpJTIwZHVuZXN8ZW58MXwwfHx8MTc2MjcxMDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Desert landscape" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-opacity duration-300"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="footer" class="bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-xl font-bold mb-4">Desert Safari Dubai</h3>
+        <p class="text-gray-400 text-sm">The most trusted way to book your desert safari in Dubai. Experience the magic of the Arabian desert with our expert guides and premium services.</p>
+      </div>
+      
+      <div>
+        <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#hero" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+          <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+          <li><a href="#featured-packages" class="text-gray-400 hover:text-white transition-colors">Safari Packages</a></li>
+          <li><a href="#other-tours" class="text-gray-400 hover:text-white transition-colors">Tours</a></li>
+          <li><a href="#gallery" class="text-gray-400 hover:text-white transition-colors">Gallery</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://wa.me/971XXXXXXXX" class="text-gray-400 hover:text-white transition-colors">WhatsApp Booking</a></li>
+          <li><a href="tel:+9714XXXXXXX" class="text-gray-400 hover:text-white transition-colors">Phone: +971-4-XXX-XXXX</a></li>
+          <li><a href="mailto:info@desertsafaridubai.com" class="text-gray-400 hover:text-white transition-colors">Email: info@desertsafaridubai.com</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+        <div class="flex space-x-4">
+          <a href="https://facebook.com/desertsafaridubai" class="text-gray-400 hover:text-white transition-colors">Facebook</a>
+          <a href="https://instagram.com/desertsafaridubai" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+          <a href="https://twitter.com/desertsafaridxb" class="text-gray-400 hover:text-white transition-colors">Twitter</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+      <p class="text-gray-400 text-sm">&copy; 2024 Desert Safari Dubai. All rights reserved.</p>
+    </div>
+  </div>
+</footer></div></mountpoint>
+
+      <!-- Core functionality scripts -->
+      <script>
+        // Initialize interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+          // Add interactive behaviors
+          const interactiveElements = document.querySelectorAll('.interactive-element');
+          interactiveElements.forEach(element => {
+            element.addEventListener('mouseenter', () => {
+              element.classList.add('hover');
+            });
+            element.addEventListener('mouseleave', () => {
+              element.classList.remove('hover');
+            });
+          });
+
+          // Initialize any dynamic content
+          const dynamicContent = document.querySelectorAll('[data-dynamic]');
+          dynamicContent.forEach(content => {
+            // Add fade-in animation
+            content.classList.add('fade-in');
+          });
+        });
+
+        // Handle navigation
+        function handleNavigation(event) {
+          const link = event.currentTarget;
+          if (link.hasAttribute('data-nav')) {
+            event.preventDefault();
+            const target = link.getAttribute('data-nav');
+            document.querySelector(target).scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+
+        // Initialize navigation
+        document.querySelectorAll('[data-nav]').forEach(link => {
+          link.addEventListener('click', handleNavigation);
+        });
+      </script>
+
+      <!-- Body Scripts -->
+      <script id="body-scripts">
+        // This script tag will be replaced with actual scripts.body content
+        if (window.scripts && window.scripts.body) {
+          document.getElementById('body-scripts').outerHTML = window.scripts.body;
+        }
+      </script>
+   </body>
+</html>
